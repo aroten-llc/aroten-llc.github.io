@@ -1,0 +1,483 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap');
+
+body {
+    background-color: #F1EAE5;
+    font-family: 'Quicksand', sans-serif;
+    color: #494343;
+    margin: 0;
+    padding: 25px 35px;
+    box-sizing: border-box;
+}
+
+#intro-large {
+    background-color: #FFFDF8;
+    color: #4A3026;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+#mee {
+    background-color: #EBDCCB;
+    color: #8B634B;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+    text-align: center;
+    border: solid 4px #FFFDF8;
+}
+
+h3 {
+    text-align: center;
+}
+
+#intro-large h2 {
+    font-size: 22px;
+    line-height: 1.5;
+}
+
+a {
+    text-decoration: none;
+    }
+    
+h1 {
+  font-family: 'Fraunces', Georgia, serif;
+  font-size: clamp(2.2rem, 5vw, 3.5rem);  /* scales */
+  font-weight: 700px;
+  color: #3d2b1f;
+    text-align: center;                   /* aligns with my centered buttons */
+  line-height: 1.15;                    /* smaller line height for multi lines titles I think */
+  letter-spacing: -0.02em;      
+          /* tighter spacing looks better large size */
+  max-width: 18ch;                      /* wraps cleanly into two lines */
+  margin: 40px auto 28px auto;          /* centers the block  */   
+}
+
+/* nav bar */
+.navbar {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    padding: 15px;
+    }
+.navbar ul {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    list-style: none;
+    gap: 10px;
+    padding: 0;
+    margin: 0;
+}
+
+.navbar li {
+    list-style: none;
+}
+
+.navbar a {
+    display: block;
+    background-color: white;
+    color: #8B634B;
+    text-decoration: none;
+    padding: 12px 18px;
+    border-radius: 18px;
+    font-family: 'Quicksand', sans-serif;
+    font-size: 18px;
+    white-space: nowrap;
+}
+
+/* S screen */
+
+@media (max-width: 700px) {
+    .navbar {
+        gap: 3px;
+        padding: 8px;
+    }
+
+    .navbar ul {
+        gap: 5px;
+    }
+
+    .navbar a {
+        padding: 7px 8px;
+        font-size: 13px;
+    }
+}
+
+
+
+/* xs screens */
+
+@media (max-width: 450px) {
+    .navbar {
+        gap: 0px;
+        padding: 3px;
+    }
+
+    .navbar ul {
+        gap: 3px;
+    }
+
+    .navbar a {
+        padding: 5px 4px;
+        font-size: 10px;
+    }
+}
+
+
+
+
+/* GallerY */
+.gallery {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+}
+
+.card {
+    flex: 0 0 100%;
+    margin: 0;
+    scroll-snap-align: start;
+    scroll-snap-stop: always;
+}
+
+.card img {
+    display: block;
+    width: 100%;
+    height: 300px;
+    object-fit: contain;
+}
+.photo-button {
+    width: 100%;
+    padding: 0;
+    border: 0;
+    background: none;
+    font: inherit;
+    cursor: pointer;
+}
+
+.info {
+    box-sizing: border-box;
+    min-height: 300px;
+    padding: 20px;
+    background: #eeeeee;
+}
+
+
+.dach-container {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 20px;
+    color: #494343;
+    font-family: 'Quicksand', sans-serif;
+    line-height: 1.7;
+}
+
+.dach-container h1,
+.dach-container h2,
+.dach-container h3 {
+    color: #3d2b1f;
+}
+
+.dach-container h1 {
+    max-width: none;
+    font-size: clamp(2rem, 5vw, 3rem);
+    margin: 20px auto;
+}
+
+.dach-intro {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 35px;
+    color: #665c56;
+}
+
+.dach-section-title {
+    text-align: center;
+    margin: 45px 0 10px;
+    font-size: clamp(1.5rem, 4vw, 2rem);
+}
+
+.dach-section-description {
+    text-align: center;
+    color: #766d67;
+    margin-bottom: 25px;
+}
+
+/* health grid */
+
+.dach-health-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.dach-health-card {
+    background: #fff;
+    padding: 22px;
+    border-radius: 16px;
+    border: 1px solid #e5d9d0;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.04);
+}
+
+.dach-health-card h3 {
+    margin-top: 0;
+    font-size: 1.2rem;
+}
+
+.dach-health-card p {
+    margin-bottom: 10px;
+}
+
+.dach-health-card strong {
+    color: #8B634B;
+}
+
+
+
+
+.dach-prevention {
+    background: #e9dcd1;
+    padding: 25px;
+    margin-top: 35px;
+    border-radius: 16px;
+}
+
+.dach-prevention h2 {
+    margin-top: 0;
+}
+
+    .dach-prevention ul {
+    padding-left: 22px;
+    }
+
+
+
+
+
+/* food */
+.dach-feeding-section {
+    margin-top: 50px;
+    }
+
+.dach-size-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.dach-size-card {
+    background: #fff;
+    padding: 20px;
+    text-align: center;
+    border-radius: 14px;
+    border: 1px solid #e5d9d0;
+    }
+
+.dach-size-card h3 {
+    margin-top: 0;
+    }
+
+/* feed the baby chart */
+
+.dach-chart-title {
+    text-align: center;
+    margin-top: 35px;
+}
+
+.dach-chart-wrapper {
+    background: #fff;
+    padding: 20px;
+    border-radius: 14px;
+    border: 1px solid #e5d9d0;
+    overflow-x: auto;
+}
+
+.dach-feeding-table {
+    width: 100%;
+    min-width: 550px;
+    border-collapse: collapse;
+    text-align: center;
+    }
+
+.dach-feeding-table th {
+    background: #8B634B;
+    color: white;
+    padding: 15px 10px;
+}
+
+.dach-feeding-table td {
+    padding: 14px 10px;
+    border-bottom: 1px solid #eee5df;
+}
+
+.dach-feeding-table tr:nth-child(even) {
+    background: #F8F3EF;
+}
+
+.dach-feeding-table tr:hover {
+    background: #eee3da;
+}
+/* notes */
+
+.dach-notice {
+    background: #fff4df;
+    padding: 18px;
+    margin-top: 25px;
+    border-radius: 8px;
+}
+footer {
+    text-align: center;
+    margin-top: 45px;
+    padding: 20px;
+    color: #766d67;
+    font-size: 13px;
+}
+
+
+
+
+/* mobile. */
+@media (max-width: 700px) {
+
+.dach-container {
+        padding: 12px;
+        margin: 15px auto;
+   }
+    .dach-health-grid {
+        grid-template-columns: 1fr;
+  }
+    .dach-size-grid {
+        grid-template-columns: 1fr;
+    }
+    .dach-health-card   {
+        padding: 18px;
+        }
+    .dach-chart-wrapper {
+        padding: 10px;
+    }
+
+}
+
+/* index */
+.dach-size-image {
+    background-color: white;
+    padding: 30px;
+    border-radius: 16px;
+    max-width: 850px;
+    width: 100%;
+    margin: 30px auto;
+    box-sizing: border-box;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+}
+.dach-size-image img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+    border-radius: 8px;
+}
+@media (max-width: 700px) {
+
+    .dach-size-image {
+        max-width: 100%;
+        padding: 12px;
+        margin: 20px auto;
+    }
+
+}
+/* xs */
+
+@media (max-width: 450px) {
+
+    .dach-size-image {
+        padding: 8px;
+        border-radius: 12px;
+    }
+
+}
+
+#worth-it {
+    background-color: white;
+    padding: 15px;
+    margin: 15px;
+    border: 4px solid #EBDCCB;
+    border-radius: 15px;
+
+}
+
+#how-to-tell {
+    background-color: white;
+    padding: 15px;
+    margin: 15px;
+    border: 4px solid #EBDCCB;
+    border-radius: 15px;
+
+}
+
+#expect {
+    background-color: white;
+    padding: 15px;
+    margin: 15px;
+    border: 4px solid #EBDCCB;
+    border-radius: 15px;
+
+}
+
+h2 {
+    color: #4A3026;
+}
+
+
+#types-intro {
+    text-align: center;
+    color: #8B634B;
+}
+
+.types-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.type-card {
+    background-color: white;
+    color: #4A3026;
+    padding: 15px;
+    margin: 10px;
+    border: 3px solid #F9E7A8;
+    border-radius: 15px;
+    text-align: center;
+    flex: 1 1 200px;
+}
+
+.type-card img {
+    width: 100%;
+    max-width: 200px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.type-card h3 {
+    color: #8B634B;
+}
+
+#puppy-guide {
+    background-color: #EBDCCB;
+    color: #4A3026;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+#puppy-guide h2 {
+    text-align: center;
+}
